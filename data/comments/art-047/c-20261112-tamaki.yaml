@@ -1,0 +1,25 @@
+# 自動収集した候補(scripts/collect_comment_candidates.py)。出典と照合し、
+# stance / claim_type / summary / tags / id を確認・修正してから verified: true にする。
+id: c-20261112-tamaki
+article_ids: [art-047]
+draft_id: null
+kind: speech
+# 要確認: claim_type は自動収集の仮値
+claim_type: quote
+# 要確認: stance は自動収集の仮値(発言者本人の立場表明に基づいて設定する)
+stance: neutral
+source_type: primary
+speaker:
+  name: "玉木雄一郎"
+  role: "衆議院議員"
+  party: "国民民主党・無所属クラブ"
+date: 2026-11-12
+venue: "衆議院憲法審査会"
+excerpt: "これは我が審査会としても立法府としても重く受け止める話だと思いますので、是非、来年の春までに発議を目指すのであれば、最も優先順位の高い項目として、合区の解消を含む選挙制度の抜本見直しをこの審査会でも優先的に議論されることを求めて、私の発言を終わります。"
+summary: ""
+summary_source: human
+source_url: "https://kokkai.ndl.go.jp/txt/122204183X00420261112/12"
+archive_url: ""
+accessed_at: 2026-12-02
+tags: []
+verified: false

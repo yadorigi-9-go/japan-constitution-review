@@ -1,0 +1,25 @@
+# 自動収集した候補(scripts/collect_comment_candidates.py)。出典と照合し、
+# stance / claim_type / summary / tags / id を確認・修正してから verified: true にする。
+id: c-20261112-abekeishi
+article_ids: [art-009]
+draft_id: null
+kind: speech
+# 要確認: claim_type は自動収集の仮値
+claim_type: quote
+# 要確認: stance は自動収集の仮値(発言者本人の立場表明に基づいて設定する)
+stance: neutral
+source_type: primary
+speaker:
+  name: "阿部圭史"
+  role: "衆議院議員"
+  party: "日本維新の会"
+date: 2026-11-12
+venue: "衆議院憲法審査会"
+excerpt: "だからこそ、我が党は、憲法九条改正五項目を掲げ、二十一世紀の戦略環境を正面から捉えた上で、憲法九条二項削除による集団的自衛権行使の全面容認と国防軍創設を行うべきだと考えます。"
+summary: ""
+summary_source: human
+source_url: "https://kokkai.ndl.go.jp/txt/122204183X00420261112/6"
+archive_url: ""
+accessed_at: 2026-12-02
+tags: []
+verified: false
