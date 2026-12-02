@@ -1,0 +1,25 @@
+# 自動収集した候補(scripts/collect_comment_candidates.py)。出典と照合し、
+# stance / claim_type / summary / tags / id を確認・修正してから verified: true にする。
+id: c-20261112-wada
+article_ids: [art-009-2]
+draft_id: jimin-2018
+kind: speech
+# 要確認: claim_type は自動収集の仮値
+claim_type: quote
+# 要確認: stance は自動収集の仮値(発言者本人の立場表明に基づいて設定する)
+stance: neutral
+source_type: primary
+speaker:
+  name: "和田政宗"
+  role: "衆議院議員"
+  party: "参政党"
+date: 2026-11-12
+venue: "衆議院憲法審査会"
+excerpt: "本日のテーマ、九条及び自衛隊の位置づけに関する集中的な討議において、参政党の意見を申し述べます。"
+summary: ""
+summary_source: human
+source_url: "https://kokkai.ndl.go.jp/txt/122204183X00420261112/14"
+archive_url: ""
+accessed_at: 2026-12-02
+tags: []
+verified: false
