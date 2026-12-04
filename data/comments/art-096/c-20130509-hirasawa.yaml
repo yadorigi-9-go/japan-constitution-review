@@ -1,0 +1,21 @@
+id: c-20130509-hirasawa
+article_ids: [art-096]
+draft_id: null
+kind: speech
+claim_type: interpretation
+stance: support
+source_type: primary
+speaker:
+  name: "平沢勝栄"
+  role: "衆議院議員"
+  party: "自由民主党"
+date: 2013-05-09
+venue: "衆議院憲法審査会"
+excerpt: "いずれにしましても、国民投票にかけて主権者である国民の意見を聞くという大きなハードルが課せられている以上、国会の賛成要件は三分の二ではなく過半数でいいのではないかと考えております。"
+summary: "自由民主党の平沢勝栄衆議院議員が、憲法第96条の国会の発議要件を各議院の総議員の三分の二以上から過半数に緩和すべきとの立場から、諸外国の改正手続との比較を挙げて日本国憲法の改正のハードルは高いと述べ、その後に国民投票が控えている以上、両議院の過半数を要件にしても法律と同じにはならないとの考えを示した。"
+summary_source: ai
+source_url: "https://kokkai.ndl.go.jp/txt/118304183X00820130509/21"
+archive_url: ""
+accessed_at: 2026-12-04
+tags: ["改正発議要件", "96条改正論"]
+verified: false
