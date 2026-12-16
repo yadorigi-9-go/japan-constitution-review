@@ -1,0 +1,25 @@
+# 自動収集した候補(scripts/collect_comment_candidates.py)。出典と照合し、
+# stance / claim_type / summary / tags / id を確認・修正してから verified: true にする。
+id: c-20261119-tamaki-2
+article_ids: [art-009]
+draft_id: null
+kind: speech
+# 要確認: claim_type は自動収集の仮値
+claim_type: quote
+# 要確認: stance は自動収集の仮値(発言者本人の立場表明に基づいて設定する)
+stance: neutral
+source_type: primary
+speaker:
+  name: "玉木雄一郎"
+  role: "衆議院議員"
+  party: "国民民主党・無所属クラブ"
+date: 2026-11-19
+venue: "衆議院憲法審査会"
+excerpt: "国民民主党の考える憲法九条の改正の目的は、先ほど申し上げました、条文と現実が大きく乖離する中で、まさに、迷宮、ラビリンスに迷い込んだかのごとき複雑怪奇な解釈によって自衛隊の存在と自衛権を規定してきたこれまでの憲法論を脱却して、自衛隊の存在と自衛権の行使に関する違憲論に終止符を打つことにあります。"
+summary: ""
+summary_source: human
+source_url: "https://kokkai.ndl.go.jp/txt/122204183X00520261119/28"
+archive_url: ""
+accessed_at: 2026-12-16
+tags: []
+verified: false
