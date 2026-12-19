@@ -11,6 +11,7 @@ src/pages/admin/stale.astro がビルド時に存在すれば読み込んで表�
 """
 
 import datetime
+import http.client
 import json
 import pathlib
 import re
@@ -61,6 +62,23 @@ def check_url(url: str) -> tuple[bool, str]:
         return False, str(e.reason)
 
 
+def check_url_safely(url: str) -> tuple[bool, str]:
+    """check_url を呼び、一時的な失敗は1回だけ再試行する。
+
+    urllib はレスポンス待ちのタイムアウトや切断 (TimeoutError, RemoteDisconnected など) を
+    URLError に包まないため、ここで捕まえないとスクリプト全体が止まり、レポートも書かれない。
+    """
+    for attempt in range(2):
+        try:
+            ok, detail = check_url(url)
+        except (TimeoutError, ConnectionError, http.client.HTTPException) as e:
+            ok, detail = False, f"{type(e).__name__}: {e}"
+        if ok or detail.startswith("HTTP 4") or attempt == 1:
+            return ok, detail
+        time.sleep(REQUEST_INTERVAL_SECONDS * 3)
+    return ok, detail
+
+
 def write_report(urls: dict[str, list[pathlib.Path]], broken: list[tuple[str, str, list[pathlib.Path]]]) -> None:
     """admin/stale ページが任意で読み込むための JSON レポートを書き出す (docs/design.md 10, Issue #52)。
 
@@ -89,7 +107,7 @@ def main() -> int:
 
     broken: list[tuple[str, str, list[pathlib.Path]]] = []
     for i, (url, paths) in enumerate(urls.items()):
-        ok, detail = check_url(url)
+        ok, detail = check_url_safely(url)
         status = "OK" if ok else "BROKEN"
         print(f"[{status}] {url} ({detail})")
         if not ok:
